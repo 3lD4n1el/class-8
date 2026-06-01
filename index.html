@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guía de Comida — Español A1/A2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link  rel="stylesheet" href="styles.css" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <p class="header-eyebrow">Español A1 · A2 — Colombia y América Latina</p>
+  <h1>Comida y<br><em>restaurantes</em></h1>
+  <p class="header-sub">Vocabulario, diálogos, gramática y ejercicios para aprender a pedir comida en español</p>
+  <div class="level-badge">
+    <span class="badge badge-a1">A1 Principiante</span>
+    <span class="badge badge-a2">A2 Elemental</span>
+  </div>
+</header>
+
+<nav>
+  <div class="nav-inner">
+    <button class="nav-btn active" onclick="showSection('vocab',this)">Vocabulario</button>
+    <button class="nav-btn" onclick="showSection('dialogos',this)">Diálogos</button>
+    <button class="nav-btn" onclick="showSection('menu',this)">Menú</button>
+    <button class="nav-btn" onclick="showSection('gramatica',this)">Gramática</button>
+    <button class="nav-btn" onclick="showSection('practica',this)">Práctica</button>
+  </div>
+</nav>
+
+<main>
+
+<!-- ══════════════════════════════════════
+     SECCIÓN 1 — VOCABULARIO
+══════════════════════════════════════ -->
+<section id="vocab" class="section active">
+  <div class="section-header">
+    <p class="section-label">Sección 1</p>
+    <h2 class="section-title">Vocabulario</h2>
+    <p class="section-desc">Toca cualquier tarjeta para ver un ejemplo en contexto colombiano.</p>
+  </div>
+
+  <div class="subsection"><h3>Frutas y verduras</h3></div>
+  <div class="vocab-grid">
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">el mango</div><div class="vocab-en">mango</div>
+      <div class="vocab-ex">En Colombia el mango es muy dulce. ¡Me encanta el jugo de mango!</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">la naranja</div><div class="vocab-en">orange</div>
+      <div class="vocab-ex">Quiero un jugo de naranja, por favor.</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">el aguacate</div><div class="vocab-en">avocado</div>
+      <div class="vocab-ex">El guacamole se hace con aguacate. ¿El plato tiene aguacate?</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">el plátano / banano</div><div class="vocab-en">plantain / banana</div>
+      <div class="vocab-ex">Los patacones son de plátano verde. Son muy ricos.</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">la papa</div><div class="vocab-en">potato (Colombia)</div>
+      <div class="vocab-ex">La sopa tiene papa, zanahoria y pollo. <span class="vocab-tip">En España dicen "patata"</span></div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">el tomate</div><div class="vocab-en">tomato</div>
+      <div class="vocab-ex">La ensalada tiene tomate, lechuga y aguacate.</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">la lechuga</div><div class="vocab-en">lettuce</div>
+      <div class="vocab-ex">¿La ensalada tiene lechuga o solo tomate?</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">la zanahoria</div><div class="vocab-en">carrot</div>
+      <div class="vocab-ex">El ajiaco tiene papa, pollo y zanahoria.</div>
+    </div>
+  </div>
+
+  <div class="subsection"><h3>Carnes y proteínas</h3></div>
+  <div class="vocab-grid">
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">el pollo</div><div class="vocab-en">chicken</div>
+      <div class="vocab-ex">Quiero el arroz con pollo, por favor. ¿Es frito o al horno?</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">la carne de res</div><div class="vocab-en">beef</div>
+      <div class="vocab-ex">La bandeja paisa tiene carne de res molida.</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">el pescado</div><div class="vocab-en">fish</div>
+      <div class="vocab-ex">El pescado frito con patacones es típico en Cartagena.</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">los mariscos</div><div class="vocab-en">seafood</div>
+      <div class="vocab-ex">¿Tienen mariscos frescos hoy? Quiero una cazuela de mariscos.</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">el huevo</div><div class="vocab-en">egg</div>
+      <div class="vocab-ex">Quiero los huevos revueltos con tostadas, por favor.</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">los frijoles</div><div class="vocab-en">beans</div>
+      <div class="vocab-ex">La bandeja paisa siempre tiene frijoles. Son riquísimos.</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">el arroz</div><div class="vocab-en">rice</div>
+      <div class="vocab-ex">En Colombia el arroz es parte de casi todos los platos.</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">la chicharrón</div><div class="vocab-en">fried pork belly</div>
+      <div class="vocab-ex">El chicharrón es típico de la bandeja paisa antioqueña.</div>
+    </div>
+  </div>
+
+  <div class="subsection"><h3>Bebidas</h3></div>
+  <div class="vocab-grid">
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">el agua fría / con gas</div><div class="vocab-en">cold / sparkling water</div>
+      <div class="vocab-ex">Una agua fría, sin gas, por favor.</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">el jugo natural</div><div class="vocab-en">fresh juice</div>
+      <div class="vocab-ex">Un jugo de maracuyá / lulo / mora, por favor.</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">el tinto</div><div class="vocab-en">black coffee (Colombia)</div>
+      <div class="vocab-ex">Un tinto, por favor. <span class="vocab-tip">Solo en Colombia = café negro</span></div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">la gaseosa</div><div class="vocab-en">soda / fizzy drink</div>
+      <div class="vocab-ex">¿Tienen gaseosa de naranja? Una gaseosa bien fría.</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">la limonada de coco</div><div class="vocab-en">coconut lemonade</div>
+      <div class="vocab-ex">La limonada de coco es típica de Cartagena y la costa colombiana.</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">la cerveza</div><div class="vocab-en">beer</div>
+      <div class="vocab-ex">Una cerveza bien fría, por favor. ¿Tienen Águila o Club Colombia?</div>
+    </div>
+  </div>
+
+  <div class="subsection"><h3>El menú y los platos</h3></div>
+  <div class="vocab-grid">
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">la entrada</div><div class="vocab-en">starter / appetizer</div>
+      <div class="vocab-ex">De entrada, una sopa de lentejas, por favor.</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">el plato principal</div><div class="vocab-en">main course</div>
+      <div class="vocab-ex">De plato principal, el arroz con pollo.</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">el postre</div><div class="vocab-en">dessert</div>
+      <div class="vocab-ex">¿Qué postres tienen? Quiero el arroz con leche.</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">el menú del día</div><div class="vocab-en">set lunch menu</div>
+      <div class="vocab-ex">¿Cuánto cuesta el menú del día? ¿Qué incluye?</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">la cuenta</div><div class="vocab-en">the bill / check</div>
+      <div class="vocab-ex">¿Me trae la cuenta, por favor? ¿Está todo incluido?</div>
+    </div>
+    <div class="vocab-card" onclick="toggleCard(this)">
+      <div class="vocab-es">la propina</div><div class="vocab-en">tip / gratuity</div>
+      <div class="vocab-ex">¿La propina está incluida? — No, es voluntaria (10%).</div>
+    </div>
+  </div>
+
+  <div class="subsection"><h3>Sabores y características</h3></div>
+  <div class="flavour-grid">
+    <span class="flavour-pill fp-yellow">dulce — sweet</span>
+    <span class="flavour-pill fp-gray">salado/a — salty</span>
+    <span class="flavour-pill fp-red">picante — spicy</span>
+    <span class="flavour-pill fp-green">suave — mild</span>
+    <span class="flavour-pill fp-green">fresco/a — fresh</span>
+    <span class="flavour-pill fp-red">caliente — hot</span>
+    <span class="flavour-pill fp-gray">frío/a — cold</span>
+    <span class="flavour-pill fp-yellow">rico/a — tasty</span>
+    <span class="flavour-pill fp-yellow">riquísimo/a — delicious</span>
+    <span class="flavour-pill fp-green">vegetariano/a — vegetarian</span>
+    <span class="flavour-pill fp-gray">sin gluten — gluten-free</span>
+    <span class="flavour-pill fp-red">ácido/a — sour / tart</span>
+  </div>
+
+  <div class="tip">
+    <strong>Nota cultural:</strong> En Colombia decimos <em>papa</em> (no "patata"), <em>tinto</em> para café negro, <em>gaseosa</em> para soda, y <em>jugo</em> en vez de "zumo". Los precios en el menú están en pesos colombianos (COP).
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     SECCIÓN 2 — DIÁLOGOS
+══════════════════════════════════════ -->
+<section id="dialogos" class="section">
+  <div class="section-header">
+    <p class="section-label">Sección 2</p>
+    <h2 class="section-title">Diálogos en el restaurante</h2>
+    <p class="section-desc">Tres conversaciones reales. Lee en voz alta para practicar la pronunciación.</p>
+  </div>
+
+  <div class="dialogue">
+    <div class="dialogue-title">Diálogo 1 — Llegar y pedir mesa</div>
+    <div class="turn">
+      <div class="avatar avatar-m">Me</div>
+      <div class="bubble">
+        <div class="bubble-role">Mesero</div>
+        <div class="bubble-es">Buenas tardes. ¿Para cuántas personas?</div>
+        <div class="bubble-en">Good afternoon. For how many people?</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="avatar avatar-c">Cl</div>
+      <div class="bubble">
+        <div class="bubble-role">Cliente</div>
+        <div class="bubble-es">Para dos personas, por favor.</div>
+        <div class="bubble-en">For two people, please.</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="avatar avatar-m">Me</div>
+      <div class="bubble">
+        <div class="bubble-role">Mesero</div>
+        <div class="bubble-es">Por aquí, por favor. ¿Tienen reserva?</div>
+        <div class="bubble-en">This way, please. Do you have a reservation?</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="avatar avatar-c">Cl</div>
+      <div class="bubble">
+        <div class="bubble-role">Cliente</div>
+        <div class="bubble-es">No, no tenemos reserva.</div>
+        <div class="bubble-en">No, we don't have a reservation.</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="avatar avatar-m">Me</div>
+      <div class="bubble">
+        <div class="bubble-role">Mesero</div>
+        <div class="bubble-es">No hay problema. Aquí tienen el menú. Les traigo agua enseguida.</div>
+        <div class="bubble-en">No problem. Here is the menu. I'll bring you water right away.</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="avatar avatar-c">Cl</div>
+      <div class="bubble">
+        <div class="bubble-role">Cliente</div>
+        <div class="bubble-es">Muchas gracias.</div>
+        <div class="bubble-en">Thank you very much.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="dialogue">
+    <div class="dialogue-title">Diálogo 2 — Pedir la comida</div>
+    <div class="turn">
+      <div class="avatar avatar-m">Me</div>
+      <div class="bubble">
+        <div class="bubble-role">Mesero</div>
+        <div class="bubble-es">¿Qué van a pedir?</div>
+        <div class="bubble-en">What are you going to order?</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="avatar avatar-c">Cl</div>
+      <div class="bubble">
+        <div class="bubble-role">Cliente</div>
+        <div class="bubble-es">De entrada, una sopa de ajiaco. Y de plato principal, el arroz con pollo.</div>
+        <div class="bubble-en">As a starter, an ajiaco soup. And as a main course, rice with chicken.</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="avatar avatar-m">Me</div>
+      <div class="bubble">
+        <div class="bubble-role">Mesero</div>
+        <div class="bubble-es">¿Y para tomar?</div>
+        <div class="bubble-en">And to drink?</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="avatar avatar-c">Cl</div>
+      <div class="bubble">
+        <div class="bubble-role">Cliente</div>
+        <div class="bubble-es">Una limonada de coco y un agua sin gas, por favor.</div>
+        <div class="bubble-en">A coconut lemonade and a still water, please.</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="avatar avatar-m">Me</div>
+      <div class="bubble">
+        <div class="bubble-role">Mesero</div>
+        <div class="bubble-es">Perfecto. ¿Algo más?</div>
+        <div class="bubble-en">Perfect. Anything else?</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="avatar avatar-c">Cl</div>
+      <div class="bubble">
+        <div class="bubble-role">Cliente</div>
+        <div class="bubble-es">No, gracias. Eso es todo por ahora.</div>
+        <div class="bubble-en">No, thank you. That's all for now.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="dialogue">
+    <div class="dialogue-title">Diálogo 3 — Preguntar sobre el plato y pedir la cuenta</div>
+    <div class="turn">
+      <div class="avatar avatar-c">Cl</div>
+      <div class="bubble">
+        <div class="bubble-role">Cliente</div>
+        <div class="bubble-es">Disculpe, ¿el ajiaco es picante?</div>
+        <div class="bubble-en">Excuse me, is the ajiaco spicy?</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="avatar avatar-m">Me</div>
+      <div class="bubble">
+        <div class="bubble-role">Mesero</div>
+        <div class="bubble-es">No, no es picante. Es suave y muy rico. Tiene papa, pollo y mazorca.</div>
+        <div class="bubble-en">No, it's not spicy. It's mild and very tasty. It has potato, chicken and corn.</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="avatar avatar-c">Cl</div>
+      <div class="bubble">
+        <div class="bubble-role">Cliente</div>
+        <div class="bubble-es">Perfecto. ¿Tienen opciones vegetarianas?</div>
+        <div class="bubble-en">Perfect. Do you have vegetarian options?</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="avatar avatar-m">Me</div>
+      <div class="bubble">
+        <div class="bubble-role">Mesero</div>
+        <div class="bubble-es">Sí, tenemos una ensalada de aguacate y un plato vegetariano del día.</div>
+        <div class="bubble-en">Yes, we have an avocado salad and a vegetarian dish of the day.</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="avatar avatar-c">Cl</div>
+      <div class="bubble">
+        <div class="bubble-role">Cliente</div>
+        <div class="bubble-es">¿Me trae la cuenta, por favor?</div>
+        <div class="bubble-en">Could you bring me the bill, please?</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="avatar avatar-m">Me</div>
+      <div class="bubble">
+        <div class="bubble-role">Mesero</div>
+        <div class="bubble-es">Claro que sí. ¿Va a pagar en efectivo o con tarjeta?</div>
+        <div class="bubble-en">Of course. Are you going to pay cash or by card?</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="avatar avatar-c">Cl</div>
+      <div class="bubble">
+        <div class="bubble-role">Cliente</div>
+        <div class="bubble-es">Con tarjeta, por favor. ¿La propina está incluida?</div>
+        <div class="bubble-en">By card, please. Is the tip included?</div>
+      </div>
+    </div>
+    <div class="turn">
+      <div class="avatar avatar-m">Me</div>
+      <div class="bubble">
+        <div class="bubble-role">Mesero</div>
+        <div class="bubble-es">No, la propina no está incluida. Es voluntaria.</div>
+        <div class="bubble-en">No, the tip is not included. It's voluntary.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="phrases-box">
+    <h3>Frases esenciales para pedir</h3>
+    <div class="phrase-row">
+      <span class="phrase-es">Quisiera… / Quiero…</span>
+      <span class="phrase-en">I would like… / I want…</span>
+    </div>
+    <div class="phrase-row">
+      <span class="phrase-es">¿Me trae…, por favor?</span>
+      <span class="phrase-en">Could you bring me…, please?</span>
+    </div>
+    <div class="phrase-row">
+      <span class="phrase-es">¿Me puede traer…?</span>
+      <span class="phrase-en">Can you bring me…?</span>
+    </div>
+    <div class="phrase-row">
+      <span class="phrase-es">Disculpe… (para llamar)</span>
+      <span class="phrase-en">Excuse me… (to call waiter)</span>
+    </div>
+    <div class="phrase-row">
+      <span class="phrase-es">¿Qué recomienda?</span>
+      <span class="phrase-en">What do you recommend?</span>
+    </div>
+    <div class="phrase-row">
+      <span class="phrase-es">Eso es todo, gracias.</span>
+      <span class="phrase-en">That's all, thank you.</span>
+    </div>
+    <div class="phrase-row">
+      <span class="phrase-es">¡Está riquísimo!</span>
+      <span class="phrase-en">It's absolutely delicious!</span>
+    </div>
+    <div class="phrase-row">
+      <span class="phrase-es">¿Está incluido el servicio?</span>
+      <span class="phrase-en">Is service included?</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     SECCIÓN 3 — MENÚ
+══════════════════════════════════════ -->
+<section id="menu" class="section">
+  <div class="section-header">
+    <p class="section-label">Sección 3</p>
+    <h2 class="section-title">Menú del restaurante</h2>
+    <p class="section-desc">Restaurante <em>La Canasta Colombiana</em> — Bogotá. Practica leyendo el menú en voz alta.</p>
+  </div>
+
+  <div class="menu-wrapper">
+    <div class="menu-section">
+      <div class="menu-head"><span>🥣</span> Entradas</div>
+      <div class="menu-body">
+        <div class="menu-item"><span class="menu-name">Sopa de ajiaco bogotano</span><span class="menu-price">$18.000</span></div>
+        <div class="menu-item"><span class="menu-name">Caldo de costilla</span><span class="menu-price">$15.000</span></div>
+        <div class="menu-item"><span class="menu-name">Ensalada de aguacate y tomate</span><span class="menu-price">$12.000</span></div>
+        <div class="menu-item"><span class="menu-name">Patacones con hogao</span><span class="menu-price">$10.000</span></div>
+        <div class="menu-item"><span class="menu-name">Empanadas de pipián (x3)</span><span class="menu-price">$9.000</span></div>
+      </div>
+    </div>
+
+    <div class="menu-section">
+      <div class="menu-head"><span>🍽️</span> Platos principales</div>
+      <div class="menu-body">
+        <div class="menu-item"><span class="menu-name">Bandeja paisa completa</span><span class="menu-price">$35.000</span></div>
+        <div class="menu-item"><span class="menu-name">Arroz con pollo y ensalada</span><span class="menu-price">$28.000</span></div>
+        <div class="menu-item"><span class="menu-name">Pescado frito con patacones</span><span class="menu-price">$32.000</span></div>
+        <div class="menu-item"><span class="menu-name">Sancocho de gallina</span><span class="menu-price">$30.000</span></div>
+        <div class="menu-item"><span class="menu-name">Cazuela de mariscos</span><span class="menu-price">$38.000</span></div>
+        <div class="menu-item"><span class="menu-name">Plato vegetariano del día</span><span class="menu-price">$22.000</span></div>
+      </div>
+    </div>
+
+    <div class="menu-section">
+      <div class="menu-head"><span>🍮</span> Postres</div>
+      <div class="menu-body">
+        <div class="menu-item"><span class="menu-name">Arroz con leche</span><span class="menu-price">$8.000</span></div>
+        <div class="menu-item"><span class="menu-name">Torta de tres leches</span><span class="menu-price">$10.000</span></div>
+        <div class="menu-item"><span class="menu-name">Helado de lulo o guanábana</span><span class="menu-price">$7.000</span></div>
+        <div class="menu-item"><span class="menu-name">Fruta de temporada</span><span class="menu-price">$6.000</span></div>
+        <div class="menu-item"><span class="menu-name">Obleas con arequipe</span><span class="menu-price">$5.000</span></div>
+      </div>
+    </div>
+
+    <div class="menu-section">
+      <div class="menu-head"><span>🥤</span> Bebidas</div>
+      <div class="menu-body">
+        <div class="menu-item"><span class="menu-name">Jugo natural (lulo, maracuyá, mora, guayaba)</span><span class="menu-price">$8.000</span></div>
+        <div class="menu-item"><span class="menu-name">Limonada de coco</span><span class="menu-price">$9.000</span></div>
+        <div class="menu-item"><span class="menu-name">Agua fría / con gas</span><span class="menu-price">$4.000</span></div>
+        <div class="menu-item"><span class="menu-name">Tinto (café negro)</span><span class="menu-price">$3.000</span></div>
+        <div class="menu-item"><span class="menu-name">Gaseosa</span><span class="menu-price">$4.000</span></div>
+        <div class="menu-item"><span class="menu-name">Cerveza Águila / Club Colombia</span><span class="menu-price">$8.000</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-footer">
+    <strong>Actividad:</strong> Mira el menú y di en voz alta: <em>"Quisiera la bandeja paisa y una limonada de coco, por favor."</em> — Luego escoge tu combinación favorita y practica pedir la entrada, el plato principal y el postre.
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     SECCIÓN 4 — GRAMÁTICA
+══════════════════════════════════════ -->
+<section id="gramatica" class="section">
+  <div class="section-header">
+    <p class="section-label">Sección 4</p>
+    <h2 class="section-title">Gramática</h2>
+    <p class="section-desc">Los puntos gramaticales más importantes para pedir comida y hablar de ella.</p>
+  </div>
+
+  <div class="gram-full">
+    <div class="gram-full-title">Querer — conjugación para pedir (A1)</div>
+    <table class="conj-table">
+      <thead>
+        <tr><th>Pronombre</th><th>Forma</th><th>Uso en el restaurante</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>yo</td><td><strong>quiero</strong></td><td>Quiero el arroz con pollo.</td></tr>
+        <tr><td>tú</td><td><strong>quieres</strong></td><td>¿Qué quieres tomar?</td></tr>
+        <tr><td>él / ella / usted</td><td><strong>quiere</strong></td><td>Mi amigo quiere la bandeja paisa.</td></tr>
+        <tr><td>nosotros</td><td><strong>queremos</strong></td><td>Queremos una mesa para cuatro.</td></tr>
+        <tr><td>ustedes</td><td><strong>quieren</strong></td><td>¿Qué quieren pedir?</td></tr>
+      </tbody>
+    </table>
+    <div class="tip" style="margin-top:1rem; margin-bottom:0;">
+      <strong>Quisiera</strong> es el condicional de <em>querer</em>. Se usa para ser más cortés y formal: <em>"Quisiera el pescado frito, por favor."</em>
+    </div>
+  </div>
+
+  <div class="gram-full">
+    <div class="gram-full-title">Ser vs. Estar con la comida (A1–A2)</div>
+    <table class="conj-table">
+      <thead>
+        <tr><th>Verbo</th><th>Uso</th><th>Ejemplo</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>ser</strong></td><td>Característica permanente del plato</td><td>El ajiaco <strong>es</strong> una sopa colombiana. El lulo <strong>es</strong> ácido.</td></tr>
+        <tr><td><strong>estar</strong></td><td>Estado o condición en este momento</td><td>La sopa <strong>está</strong> caliente. El postre <strong>está</strong> riquísimo.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="gram-grid">
+    <div class="gram-card">
+      <div class="gram-card-title">Pedir con cortesía</div>
+      <div class="gram-card-body">Usa estas fórmulas para pedir de forma natural y respetuosa en el restaurante.</div>
+      <div class="gram-examples">
+        <strong>¿Me trae…, por favor?</strong><br>
+        ¿Me trae la cuenta?<br><br>
+        <strong>¿Me puede traer…?</strong><br>
+        ¿Me puede traer más agua?<br><br>
+        <strong>Disculpe + pregunta</strong><br>
+        Disculpe, ¿tienen menú del día?
+      </div>
+    </div>
+
+    <div class="gram-card">
+      <div class="gram-card-title">¿Tienen…? / ¿Hay…?</div>
+      <div class="gram-card-body">Para preguntar si algo está disponible en el restaurante.</div>
+      <div class="gram-examples">
+        <strong>¿Tienen</strong> opciones vegetarianas?<br>
+        <strong>¿Tienen</strong> la cuenta?<br><br>
+        <strong>¿Hay</strong> sopa hoy?<br>
+        <strong>¿Hay</strong> mesa disponible?
+      </div>
+    </div>
+
+    <div class="gram-card">
+      <div class="gram-card-title">De entrada / principal / postre</div>
+      <div class="gram-card-body">Expresiones para ordenar cada parte de la comida en orden.</div>
+      <div class="gram-examples">
+        <strong>De entrada,</strong> una sopa de ajiaco.<br>
+        <strong>De plato principal,</strong> el arroz con pollo.<br>
+        <strong>De postre,</strong> arroz con leche.<br>
+        <strong>Para tomar,</strong> un jugo de lulo.
+      </div>
+    </div>
+
+    <div class="gram-card">
+      <div class="gram-card-title">Artículos con comida</div>
+      <div class="gram-card-body">Recuerda usar el artículo correcto según el género del sustantivo.</div>
+      <div class="gram-examples">
+        <strong>el</strong> pollo, el arroz, el postre, el jugo<br>
+        <strong>la</strong> sopa, la carne, la cuenta, la propina<br><br>
+        Quiero <strong>el</strong> arroz con pollo.<br>
+        ¿Me trae <strong>la</strong> cuenta?
+      </div>
+    </div>
+
+    <div class="gram-card">
+      <div class="gram-card-title">Ir a + infinitivo (A2)</div>
+      <div class="gram-card-body">Para hablar de lo que vas a pedir o hacer (futuro inmediato).</div>
+      <div class="gram-examples">
+        ¿Qué <strong>van a pedir</strong>?<br>
+        <strong>Voy a pedir</strong> el pescado frito.<br>
+        <strong>Va a pagar</strong> con tarjeta.<br>
+        <strong>Vamos a tomar</strong> un jugo natural.
+      </div>
+    </div>
+
+    <div class="gram-card">
+      <div class="gram-card-title">Muy / bastante / demasiado</div>
+      <div class="gram-card-body">Adverbios para intensificar los adjetivos de sabor.</div>
+      <div class="gram-examples">
+        La sopa está <strong>muy</strong> caliente.<br>
+        El postre está <strong>bastante</strong> dulce.<br>
+        Está <strong>demasiado</strong> salado para mí.<br>
+        ¡Está <strong>riquísimo</strong>! (muy rico)
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     SECCIÓN 5 — PRÁCTICA
+══════════════════════════════════════ -->
+<section id="practica" class="section">
+  <div class="section-header">
+    <p class="section-label">Sección 5</p>
+    <h2 class="section-title">Práctica</h2>
+    <p class="section-desc">Completa los espacios con la palabra o frase correcta.</p>
+  </div>
+
+  <div class="ex-list">
+    <div class="ex-item">
+      1. &nbsp;¿<input type="text" id="q1" placeholder="verbo cortés"> un café, por favor? &nbsp;— ¡Claro que sí!
+      <div class="ex-answer" id="a1">Quisiera / Quiero / Me trae</div>
+    </div>
+    <div class="ex-item">
+      2. &nbsp;La sopa <input type="text" id="q2" placeholder="ser o estar"> muy caliente ahora. (estado actual)
+      <div class="ex-answer" id="a2">está</div>
+    </div>
+    <div class="ex-item">
+      3. &nbsp;El ajiaco <input type="text" id="q3" placeholder="ser o estar"> una sopa colombiana muy famosa. (característica)
+      <div class="ex-answer" id="a3">es</div>
+    </div>
+    <div class="ex-item">
+      4. &nbsp;De plato <input type="text" id="q4" placeholder="___">, quiero el arroz con pollo.
+      <div class="ex-answer" id="a4">principal</div>
+    </div>
+    <div class="ex-item">
+      5. &nbsp;<input type="text" id="q5" placeholder="una palabra">, ¿tienen opciones vegetarianas?
+      <div class="ex-answer" id="a5">Disculpe</div>
+    </div>
+    <div class="ex-item">
+      6. &nbsp;¿<input type="text" id="q6" placeholder="¿T____ o H____ ___?"> mariscos frescos hoy?
+      <div class="ex-answer" id="a6">Tienen / Hay</div>
+    </div>
+    <div class="ex-item">
+      7. &nbsp;¿Va a pagar en efectivo o <input type="text" id="q7" placeholder="con ___">?
+      <div class="ex-answer" id="a7">con tarjeta</div>
+    </div>
+    <div class="ex-item">
+      8. &nbsp;¿La propina <input type="text" id="q8" placeholder="verbo"> incluida? &nbsp;— No, es voluntaria.
+      <div class="ex-answer" id="a8">está</div>
+    </div>
+    <div class="ex-item">
+      9. &nbsp;Una limonada de coco y un agua sin <input type="text" id="q9" placeholder="___">, por favor.
+      <div class="ex-answer" id="a9">gas</div>
+    </div>
+    <div class="ex-item">
+      10. &nbsp;¡El postre está <input type="text" id="q10" placeholder="adjetivo de sabor">! Me encantó. (muy rico)
+      <div class="ex-answer" id="a10">riquísimo / delicioso / muy rico</div>
+    </div>
+    <div class="ex-item">
+      11. &nbsp;¿Qué <input type="text" id="q11" placeholder="ir a + ___"> pedir? &nbsp;— Voy a pedir el pescado.
+      <div class="ex-answer" id="a11">van a / vamos a</div>
+    </div>
+    <div class="ex-item">
+      12. &nbsp;De <input type="text" id="q12" placeholder="parte de la comida">, quiero el arroz con leche.
+      <div class="ex-answer" id="a12">postre</div>
+    </div>
+  </div>
+
+  <div class="actions">
+    <button class="btn-primary" onclick="showAnswers()">Ver respuestas</button>
+    <button class="btn-outline" onclick="resetExercise()">Limpiar</button>
+  </div>
+
+  <div class="tip tip-green" style="margin-top:2rem;">
+    <strong>Actividad extra:</strong> Con un compañero o compañera, practica el roleplay completo — uno es el mesero y el otro es el cliente. Usa el menú de la sección 3. Luego cambien de rol.
+  </div>
+</section>
+
+</main>
+
+<footer>
+  Español A1 · A2 &mdash; Comida y restaurantes &mdash; Contexto colombiano y latinoamericano
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
